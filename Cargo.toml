@@ -1,0 +1,13 @@
+[package]
+name = "tetris4r"
+version = "0.1.0"
+edition = "2024"
+description = "Minimal playable terminal Tetris in Rust"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/qchen-fdii-cardc/tetris4r"
+keywords = ["tetris", "terminal", "game"]
+categories = ["games", "command-line-utilities"]
+
+[dependencies]
+crossterm = "0.29"
